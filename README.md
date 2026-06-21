@@ -1,4 +1,8 @@
 # Multimodal AI Product Understanding System
+## Run Notebook
+
+Google Colab Link:
+https://colab.research.google.com/drive/1vi6BF_dTyjemJjZI3z4nQlKsPmdR6LVp?usp=sharing
 
 ## Overview
 This project implements a Multimodal AI system that understands product images and automatically generates intelligent product listings.
@@ -69,3 +73,19 @@ Inspired by AI systems used in modern e-commerce platforms for:
 - Product recommendation systems
 
 This acts like an AI product assistant that helps sellers create faster and smarter listings.
+
+## Project Output
+
+### Multimodal AI Web Interface
+
+![Output Screenshot](screenshot1.jpeg)
+
+## Final Result
+
+The system successfully analyzes product images and generates:
+- Product Category
+- AI Product Description
+- Product Attributes
+- Confidence Score
+
+This demonstrates an end-to-end Multimodal AI pipeline for automated e-commerce product listing generation.
